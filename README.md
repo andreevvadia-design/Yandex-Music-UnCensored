@@ -25,7 +25,7 @@
 
 Браузерная версия для **Android 8.0 и новее**. Яндекс Музыка открывается внутри приложения, а для треков с совпадающим ID поддерживаются альтернативные записи из каталога.
 
-[**Скачать APK 0.2.1**](https://github.com/andreevvadia-design/Yandex-Music-UnCensored/releases/download/android-v0.2.1/UnCensored-Android-Browser-0.2.1.apk)
+[**Скачать APK 0.2.1**](https://github.com/andreevvadia-design/Yandex-Music-UnCensored/releases/download/desktop-v0.1.1/UnCensored-Android-Browser-0.2.1.apk)
 
 
 ## Благодарности
