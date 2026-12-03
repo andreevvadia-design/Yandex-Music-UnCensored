@@ -21,6 +21,13 @@
 
 Установщик включает клиент версии 5.129.0. Сборка использует собственный профиль и ставится рядом с официальной Яндекс Музыкой. Установщик не подписан.
 
+## Версия для Android
+
+Браузерная версия для **Android 8.0 и новее**. Яндекс Музыка открывается внутри приложения, а для треков с совпадающим ID поддерживаются альтернативные записи из каталога.
+
+[**Скачать APK 0.2.1**](https://github.com/andreevvadia-design/Yandex-Music-UnCensored/releases/download/android-v0.2.1/UnCensored-Android-Browser-0.2.1.apk)
+
+
 ## Благодарности
 
 Проект основан на работе [Iakovyt](https://github.com/Iakovyt/Yandex-Music-UnCensored). Источники записей — [FckCensorData](https://github.com/Hazzz895/FckCensorData) и [FkCensorData](https://github.com/fcensor-data/FkCensorData). Сборка не меняет каталог Яндекса и не заменяет подписку Плюс.
