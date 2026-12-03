@@ -2,7 +2,7 @@
 
 Неофициальная сборка Яндекс Музыки для **Windows x64** с чёрно-белым оформлением, обновлённой «Моей волной» и поиском восстановленных треков.
 
-[**Скачать установщик для Windows**](https://github.com/andreevvadia-design/Yandex-Music-UnCensored/releases/download/desktop-v0.1.0/YandexMusic-UnCensored-Setup.exe) · [Релизы](https://github.com/andreevvadia-design/Yandex-Music-UnCensored/releases)
+[**Скачать установщик для Windows**](https://github.com/andreevvadia-design/Yandex-Music-UnCensored/releases/latest/download/YandexMusic-UnCensored-Setup.exe) · [Релизы](https://github.com/andreevvadia-design/Yandex-Music-UnCensored/releases)
 
 ![Моя волна в настольном клиенте](docs/desktop-preview.png)
 
